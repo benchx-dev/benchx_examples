@@ -5,7 +5,7 @@ export BUILD=$NUMPY/build-install   # the build directory the provider reports
 rev=`git -C $NUMPY rev-parse --short main`
 
 # hack: path to the spin-built numpy
-export PYTHONPATH=$BUILD/usr/lib/python3.12/site-packages/
+export PYTHONPATH=$BUILD/usr/lib/python3.13/site-packages/
 python -c"import numpy as np; print('\n>>>> ', np.__version__)"
 echo $rev
 

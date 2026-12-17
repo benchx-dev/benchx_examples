@@ -26,7 +26,7 @@ for rev in $MAIN v2.4.3 v2.4.0 v2.30; do
     popd
 
     # hack: path to the spin-built numpy
-    export PYTHONPATH=$BUILD/usr/lib/python3.12/site-packages/
+    export PYTHONPATH=$BUILD/usr/lib/python3.13/site-packages/
     python -c"import numpy as np; print('\n>>>> ', np.__version__)"
     echo $rev
 
